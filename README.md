@@ -15,7 +15,7 @@
 - 🎓 **Student @ Parul University**
 - 🧠 Currently diving into **Java, Spring Boot & Web Development**
 - 🚀 Building full-stack apps & exploring modern backend technologies
-- 💬 Ask me about **Java, Spring Boot, JavaScript, HTML, CSS, javascript, React.js, MySQL, RestAPI, Hibernate, Maven, Sprin MVC**
+- 💬 Ask me about **Java, Spring Boot, JavaScript, HTML, CSS**
 - 📫 Reach me at: **harshal.gilitwala2020@gmail.com**
 - ⚡ Fun Fact: I turn ☕ coffee into code!
 
@@ -24,7 +24,7 @@
 ## 🛠️ Technologies & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,javascript,html,css,vscode,github,git&perline=8" />
+  <img src="https://skillicons.dev/icons?i=java,spring,javascript,html,css,vscode,github, React.js, MySQL, RestAPI, Hibernate, Maven, Sprin MVCgit&perline=8" />
 </p>
 
 ---
